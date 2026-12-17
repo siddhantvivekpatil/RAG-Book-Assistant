@@ -1,5 +1,7 @@
 ![image alt](https://github.com/siddhantvivekpatil/RAG-Book-Assistant/blob/749b019fbc4e47e70c95be6e9d15c8fb1783c314/Screenshot%202026-12-17%20102331.png)
 
+![image alt](https://github.com/siddhantvivekpatil/RAG-Book-Assistant/blob/2a8c3bf57cc1a49d999af92537aed197fbcab4ba/Screenshot%202026-12-17%20102355.png)
+
 #  RAG Assisted Book
 
 RAG Assisted Book is a Retrieval-Augmented Generation (RAG) application built using Python and Streamlit. It allows users to upload PDF documents and interact with their content through an LLM-powered question-answering system.
